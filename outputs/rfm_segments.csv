@@ -1,0 +1,7 @@
+segment,customers,pct_of_customers,revenue_brl,pct_of_revenue,avg_spend_per_customer_brl,avg_recency_days,avg_orders
+Dormant / at risk,36357,38.94,5872170.22,38.08,161.51,394.0,1.0
+Big one-time spenders,10174,10.9,4453770.49,28.88,437.76,132.0,1.0
+Recent one-time buyers,29192,31.27,2820005.4,18.29,96.6,90.0,1.0
+Regular one-time buyers,14834,15.89,1412158.45,9.16,95.2,219.0,1.0
+Repeat buyers,1816,1.95,496752.31,3.22,273.54,291.0,2.08
+"Champions (repeat, recent, high spend)",985,1.06,367604.9,2.38,373.2,88.0,2.18
